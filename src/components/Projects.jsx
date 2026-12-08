@@ -17,11 +17,11 @@ export default function Projects() {
       <div className="section-heading section-heading-split">
         <div>
           <p className="eyebrow">Projets dynamiques</p>
-          <h2>Des projets qui montrent ma progression de développeur fullstack.</h2>
+          <h2>Des réalisations, du besoin métier au logiciel.</h2>
         </div>
         <p>
-          Cliquez sur une carte pour changer le projet actif, ses informations,
-          ses badges et son ambiance visuelle.
+          Sélectionnez un projet pour découvrir son objectif, les choix techniques
+          et les compétences mises en pratique.
         </p>
       </div>
 
@@ -148,7 +148,7 @@ export default function Projects() {
                     </a>
                   ) : (
                     <span className="button button-secondary button-disabled">
-                      Démo à venir
+                      Pas de démo publique
                     </span>
                   )}
                 </div>

@@ -11,16 +11,16 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, ease: "easeOut" }}
         >
-          <p className="eyebrow">Portfolio développeur</p>
+          <p className="eyebrow">Antoine Gousset · Portfolio</p>
           <h1>
-            Développeur web <span>fullstack</span>
+            Développeur <span>Full Stack</span>
           </h1>
           <p className="hero-lead">
-            Je conçois des interfaces et applications web simples,
-            utiles et pensées pour les vrais utilisateurs.
+            Produit &amp; IA — Développeur diplômé (RNCP niveau 5), je conçois des applications
+            web utiles en associant développement logiciel et compréhension métier.
           </p>
           <p className="hero-angle">
-            Développement web, produit, UX et résolution de problèmes.
+            Rennes et télétravail · Disponible dès janvier 2027 pour un poste junior ; ouvert à une alternance en 2027.
           </p>
 
           <div className="hero-actions" aria-label="Actions principales">
