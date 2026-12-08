@@ -30,7 +30,7 @@ export default function About() {
         </p>
 
         <p>
-          Après 18 ans dans la grande distribution, jusqu'au poste de directeur
+          Après plus de 15 ans dans la grande distribution, jusqu'au poste de directeur
           adjoint, j'apporte au développement une expérience du management,
           de la priorisation et des besoins métier. Je développe aussi KERNO,
           un projet SaaS B2B qui relie ces deux parcours.
