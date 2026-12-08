@@ -13,14 +13,14 @@ export default function Hero() {
         >
           <p className="eyebrow">Portfolio développeur</p>
           <h1>
-            Développeur web <span>fullstack</span>
+            Développeur <span>full-stack junior</span>
           </h1>
           <p className="hero-lead">
-            Je conçois des interfaces et applications web simples,
-            utiles et pensées pour les vrais utilisateurs.
+            Développeur diplômé (RNCP niveau 5), je conçois des applications
+            web utiles en associant développement logiciel et compréhension métier.
           </p>
           <p className="hero-angle">
-            Développement web, produit, UX et résolution de problèmes.
+            Rennes et télétravail · Recherche d'un poste junior ou d'une alternance pour 2027.
           </p>
 
           <div className="hero-actions" aria-label="Actions principales">
