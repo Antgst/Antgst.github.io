@@ -148,7 +148,7 @@ export default function Projects() {
                     </a>
                   ) : (
                     <span className="button button-secondary button-disabled">
-                      Démo à venir
+                      Pas de démo publique
                     </span>
                   )}
                 </div>

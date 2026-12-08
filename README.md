@@ -12,43 +12,37 @@ Portfolio professionnel construit avec React, Vite, Motion for React et CSS cust
 
 ## Démarrage rapide
 
+Avec Node.js 22 et npm :
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Build local
+## Validation locale (sans publication)
 
 ```bash
+npm test
 npm run build
 npm run preview
 ```
 
+Les tests Node vérifient les données des cartes, le format des liens et la présentation de KERNO sans accès au dépôt privé. Ils n'exécutent pas React et ne vérifient pas la disponibilité des liens externes.
+
+Recette navigateur sur le site servi localement :
+
+- Vérifier les cinq sections, le titre de la page, les liens d'ancrage et le CV.
+- À 320, 375, 768 et 1440 px, vérifier l'absence de débordement horizontal et la lisibilité des cinq groupes de compétences.
+- Parcourir les quatre projets au clavier (Tab, Entrée/Espace) ; vérifier l'état actif et la cohérence des textes, tags et liens affichés.
+- Vérifier que KERNO est sélectionné au chargement, sans lien de dépôt ni démo publique.
+- Ouvrir les liens publics vers HBnB, Simple Shell, GitHub et LinkedIn ; vérifier le téléchargement du CV et les erreurs console.
+- Consigner les résultats réellement observés et les éventuelles régressions avant fusion.
+
 ## Déploiement GitHub Pages
 
-### Cas recommandé pour `Antgst.github.io`
+Le workflow `.github/workflows/deploy.yml` publie sur GitHub Pages après un push sur `main` (y compris une fusion de PR) ou un déclenchement manuel. Conserver `base: "/"` pour `Antgst.github.io`.
 
-Gardez `base: "/"` dans `vite.config.js`, puis :
-
-```bash
-npm run build
-npm run deploy
-```
-
-### Cas d'un repo projet
-
-Exemple pour un repo `portfolio` :
-
-```bash
-VITE_BASE_PATH="/portfolio/" npm run build
-npx gh-pages -d dist
-```
-
-Sur Windows PowerShell :
-
-```powershell
-$env:VITE_BASE_PATH="/portfolio/"; npm run build; npx gh-pages -d dist
-```
+La validation locale n'utilise ni `npm run deploy` ni `gh-pages`, ni déclenchement du workflow de déploiement. Toute fusion vers `main` exige une autorisation de publication explicite.
 
 ## Personnalisation rapide
 
