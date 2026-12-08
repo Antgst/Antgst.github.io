@@ -36,8 +36,9 @@ export default function Contact() {
         <p className="eyebrow">Contact</p>
         <h2>Discutons d’un projet web utile, clair et bien construit.</h2>
         <p>
-          Disponible pour échanger autour d’un projet, d’une opportunité ou
-          d’une collaboration frontend/fullstack.
+          Je recherche pour 2027 un poste de développeur full-stack junior
+          ou une alternance dans le cadre d'une poursuite d'études,
+          dans la région rennaise ou en télétravail.
         </p>
 
         <div className="contact-grid">
