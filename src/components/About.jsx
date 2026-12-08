@@ -22,11 +22,18 @@ export default function About() {
         transition={{ duration: 0.45, delay: 0.05, ease: "easeOut" }}
       >
         <p>
-          Développeur web fullstack en formation, je construis des projets
-          concrets autour du frontend, du backend et de la conception produit.
-          Mon parcours terrain m’apporte une vision utilisateur forte, mais mon
-          objectif est clair : créer des solutions web modernes, utiles et bien
-          structurées.
+          Titulaire du titre professionnel Développeur web et web mobile
+          (RNCP niveau 5) depuis novembre 2026, avec les félicitations du jury.
+          Je termine un stage full-stack chez OKWIND en décembre 2026, au sein
+          d'une équipe qui travaille avec des tickets, des revues de code,
+          des tests et des pipelines d'intégration continue.
+        </p>
+
+        <p>
+          Après 18 ans dans la grande distribution, jusqu'au poste de directeur
+          adjoint, j'apporte au développement une expérience du management,
+          de la priorisation et des besoins métier. Je développe aussi KERNO,
+          un projet SaaS B2B qui relie ces deux parcours.
         </p>
 
         <div className="about-pill-row" aria-label="Angles forts du parcours">
