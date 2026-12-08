@@ -1,5 +1,25 @@
 export const projects = [
   {
+    id: "saas-b2b-marketplace",
+    title: "KERNO",
+    eyebrow: "Projet entrepreneurial · SaaS B2B",
+    context:
+      "Marketplace B2B en cours de développement, issue de mon expérience dans la grande distribution.",
+    objective:
+      "Faciliter la découverte de fournisseurs et de leurs produits par les magasins, puis initier des demandes de contact ou de devis structurées.",
+    shows:
+      "React, Vite, Node.js, Express, PostgreSQL et Prisma : authentification et rôles, profils, catalogue, recherche, API REST et demandes commerciales. Tests, documentation et CI/CD accompagnent le développement du MVP.",
+    angle:
+      "Un projet qui relie mon expérience métier à la conception produit et au développement full-stack. MVP en développement ; code privé pour préserver le projet entrepreneurial.",
+    tags: ["React", "Vite", "Node.js", "Express", "PostgreSQL", "Prisma", "Docker", "Tests", "CI/CD"],
+    githubUrl: null,
+    demoUrl: null,
+    status: "Dépôt privé · MVP en cours",
+    accent: "#c9a96e",
+    secondary: "#58a6ff",
+    visualLabel: "Marketplace SaaS B2B",
+  },
+  {
     id: "hbnb",
     title: "HBNB",
     eyebrow: "Projet Holberton fullstack",
@@ -11,7 +31,7 @@ export const projects = [
     angle:
       "Mon projet Holberton le plus complet, couvrant plusieurs étapes d’un produit web.",
     tags: ["Python", "Flask", "REST API", "SQL", "Frontend", "Architecture"],
-    githubUrl: "https://github.com/Antgst/holbertonschool-hbnb",
+    githubUrl: "https://github.com/Antgst-Holberton/holbertonschool-hbnb",
     demoUrl: null,
     accent: "#58a6ff",
     secondary: "#c9a96e",
@@ -30,31 +50,11 @@ export const projects = [
     angle:
       "Un projet système solide qui montre ma compréhension du fonctionnement bas niveau d’un terminal et de l’exécution de commandes.",
     tags: ["C", "UNIX", "fork", "execve", "waitpid", "Parsing"],
-    githubUrl: "https://github.com/Antgst/holbertonschool-simple_shell",
+    githubUrl: "https://github.com/Antgst-Holberton/holbertonschool-simple_shell",
     demoUrl: null,
     accent: "#7ee787",
     secondary: "#58a6ff",
     visualLabel: "Unix process execution",
-  },
-  {
-    id: "saas-b2b-marketplace",
-    title: "SaaS B2B Marketplace",
-    eyebrow: "Projet personnel produit",
-    context:
-      "Projet personnel et portfolio autour d’une marketplace B2B destinée à connecter des magasins et des fournisseurs autour d’un parcours produit clair.",
-    objective:
-      "Créer une plateforme permettant aux magasins de rechercher des produits, découvrir des fournisseurs et initier une prise de contact commerciale structurée.",
-    shows:
-      "Vision produit, conception MVP, parcours utilisateur, architecture fullstack et capacité à transformer un besoin métier réel en solution web structurée.",
-    angle:
-      "Un projet produit fullstack qui illustre ma capacité à partir d’un besoin métier réel pour concevoir une solution web utile et structurée.",
-    tags: ["SaaS", "B2B", "Marketplace", "MVP", "Fullstack", "UX"],
-    githubUrl: null,
-    demoUrl: null,
-    status: "Projet en cours",
-    accent: "#c9a96e",
-    secondary: "#58a6ff",
-    visualLabel: "Fullstack product strategy",
   },
   {
     id: "portfolio",
